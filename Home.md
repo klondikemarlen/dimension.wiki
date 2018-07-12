@@ -1,4 +1,4 @@
 Welcome to the Dimension wiki!
 
 Useful links:
-[test_text](test_url)
+- [Installing Kivy on Windows 10](https://github.com/klondikemarlen/Dimension/wiki/Installing-Kivy-on-Windows-10)
