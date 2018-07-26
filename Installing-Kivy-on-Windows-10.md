@@ -6,7 +6,7 @@ You will need at least:
 - Python2.7 + pip on WSL
 
 General Steps (these will become more specific every time I reinstall everything and can't read my own directions):
-1. [Install Kivy on Windows via pip](https://kivy.org/docs/installation/installation-windows.html). I used Python 3.5.4
+1. [Install Kivy on Windows via pip](https://github.com/kivy/buildozer#installing-buildozer-with-python2-support). I used Python 3.5.4
 2. [Try to run a Hello World with Kivy on Windows](https://kivy.org/docs/guide/basic.html). Once that is working move on to installing Buildozer on WSL.
 3. [Try to install Buildozer on WSL via pip](https://buildozer.readthedocs.io/en/latest/installation.html). You will also need to install the dependencies.
 4. Install a local version of Kivy via pip via Python2.7. NOTE: kivy and cython versions must be compatible. See https://kivy.org/docs/installation/deps-cython.html I used Kivy 1.10.0 -> Cython==0.25.2
