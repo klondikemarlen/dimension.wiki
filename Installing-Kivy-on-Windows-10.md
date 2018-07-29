@@ -12,7 +12,7 @@ Release:        16.04
 Codename:       xenial
 ```
 - Python2.7 + pip on WSL
-- Installed via apt [text](url), installed in virtualenv via pip [text](url). (files to be added in next commit).
+- Installed via [apt, list of packages](https://github.com/klondikemarlen/Dimension/blob/master/installed_packages.txt), installed in virtualenv via [pip, list of packages](https://github.com/klondikemarlen/Dimension/blob/master/pip_installed_packages.txt).
 ## Android stuff
 - `ls build-tools/` -> 19.1.0  25.0.2  28.0.1
 - `platform-tools/adb --version` -> Android Debug Bridge version 1.0.40
