@@ -1,9 +1,22 @@
 Installing Kivy on Windows 10 is an arduous process.
 
 You will need at least:
-- WSL (Windows Subsystem for Linus) - I'm using Ubuntu Bash.
-- Python3.5 on Windows (try other version at your own risk :P) - I installed it through the python msi installer and double checked the System Environmental variables myself.
+- Python3.5 on Windows (try other version at your own risk :P) - I installed it through the python msi installer and double checked the System Environmental variables myself. (Easy)
+- WSL (Windows Subsystem for Linus) - I'm using Ubuntu Bash. (Easy, install through Windows Store).
+- `lsb_release -a`
+```
+No LSB modules are available.
+Distributor ID: Ubuntu
+Description:    Ubuntu 16.04.4 LTS
+Release:        16.04
+Codename:       xenial
+```
 - Python2.7 + pip on WSL
+- Installed via apt [text](url), installed in virtualenv via pip [text](url). (files to be added in next commit).
+## Android stuff
+- `ls build-tools/` -> 19.1.0  25.0.2  28.0.1
+- `platform-tools/adb --version` -> Android Debug Bridge version 1.0.40
+- `tools/bin/sdkmanager --version` -> 26.1.1 (migrated to "tools_r25.2.5-linux.zip" manually, then to 26.1.1 via sdkmanager)
 
 General Steps (these will become more specific every time I reinstall everything and can't read my own directions):
 1. [Install Kivy on Windows via pip](https://github.com/kivy/buildozer#installing-buildozer-with-python2-support). I used Python 3.5.4
