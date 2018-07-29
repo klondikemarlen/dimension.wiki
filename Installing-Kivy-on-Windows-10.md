@@ -11,15 +11,17 @@ General Steps (these will become more specific every time I reinstall everything
 3. [Try to install Buildozer on WSL via pip](https://buildozer.readthedocs.io/en/latest/installation.html). You will also need to install the dependencies.
 4. Install a local version of Kivy via pip via Python2.7. NOTE: kivy and cython versions must be compatible. See https://kivy.org/docs/installation/deps-cython.html I used Kivy 1.10.0 -> Cython==0.25.2
 5. Try and run Buildozer in Bash: $ `buildozer -v android debug` This will fail.
-7. Note infromation here: https://github.com/kivy/kivy/wiki/Android-SDK-NDK-Information. This tells you how to avoid breaking everything.
-6. `/home/marlen/.buildozer/android/platform/android-sdk-20/tools/android update sdk --no-ui`
-7. `cd /home/marlen/.buildozer/android/platform/android-sdk-20/temp`
-6. `unzip tools_r22.6.2-linux.zip` 
-9. Then `cd ..` -> '/home/marlen/.buildozer/android/platform/android-sdk-20" 
-10. then `rm -rf tools` 
-11. and finally `mv temp/tools .` (period is part of the last command). 
-12. Repeat last 6 steps until Buildozer debug doesn't fail, then move on to the next step. 
-7. ADB must be the same version in Windows and WSL.
+6. Note infromation here: https://github.com/kivy/kivy/wiki/Android-SDK-NDK-Information. This tells you how to avoid breaking everything.
+7. `/home/marlen/.buildozer/android/platform/android-sdk-20/tools/android update sdk --no-ui`
+8. `cd /home/marlen/.buildozer/android/platform/android-sdk-20`
+9. `rm -rf tools`
+10. `cd temp`
+11. `unzip tools_r22.6.2-linux.zip` -> or whatever the highest r* is in this folder. 
+12. Then `cd ..` -> '/home/marlen/.buildozer/android/platform/android-sdk-20"  
+13. and finally `mv temp/tools .` (period is part of the last command). 
+14. Repeat last 7 steps until no more updates are available. `buildozer -v android debug` should now pass.
+15. Now before using `buildozer -v android deploy` ... update the adb version on Windows and WSL until they match.
+15. ADB must be the same version in Windows and WSL.
 I used C:\> `choco install adb` -> "adb 28.0.0" -> C:\> `adb version` and on Bash $ `buildozer android adb --version`. Both should produce a "version 1.0.40":
 ```
     Android Debug Bridge version 1.0.40
