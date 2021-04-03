@@ -1,6 +1,6 @@
 # Folder/File Layout Interface
 
-file:///home/marlen/Downloads/IMG_20210403_155123301_HDR.jpg
+![dimesion-file-folder-viewer](https://user-images.githubusercontent.com/23045206/113493829-d76ab800-9497-11eb-838b-b76f689e89bf.png)
 
 ## Implementation
 - Will implement with D3
